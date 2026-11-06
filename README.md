@@ -1,7 +1,7 @@
 # HemeAtlas
 
 
-[Explore the website](https://hemeatlas.aigenomicsyulab.com/) · [Website manual](https://hemeatlas.aigenomicsyulab.com/#user-guide-preview) · [Data downloads](#data-downloads) · [Analysis notebooks](#analysis-notebooks)
+[Explore the website](https://hemeatlas.aigenomicsyulab.com/) · [Data downloads](#data-downloads) · [Analysis notebooks](#analysis-notebooks)
 
 ## About the study
 
@@ -28,28 +28,26 @@ The resulting networks represent model-inferred regulatory associations. Predict
 
 ## Using the HemeAtlas website
 
-Open **[hemeatlas.aigenomicsyulab.com](https://hemeatlas.aigenomicsyulab.com/)** and use the four navigation cards at the top of the page. Browser exploration does not require installing this repository.
+Open **[hemeatlas.aigenomicsyulab.com](https://hemeatlas.aigenomicsyulab.com/)** and open a module using its homepage card. Browser exploration does not require installing this repository.
 
 | Module | What you can explore | How to start |
 | --- | --- | --- |
-| **Single cell omics** | RNA expression, chromatin-derived gene activity, cell annotations, and genomic tracks | Choose a modality and annotation label, enter a gene symbol, select an autocomplete suggestion, and click **Query**. |
-| **Motif-centered Network** | Cell-type-resolved motif regulatory networks | Choose a cell type, adjust the edge count and weight range, and select a motif to focus the network. |
-| **Variant mechanism** | Predicted TF complex structures and associated ClinVar variant sites | In **Common** mode, select a TF pair and click a residue link in the ClinVar table to highlight it in the structure viewer. |
-| **Data Download** | Single-cell data, SEACells, model checkpoints, regulatory associations, structures, and variant tables | Select a resource or use **View & Download** to choose a file from a grouped resource. |
+| **Single-cell Multiomics** | RNA expression, ATAC-derived gene activity, cell annotations, and genomic tracks | Choose **Single cell** or **SEACells** and an annotation label, enter a gene symbol, select an autocomplete suggestion, and click **Query**. |
+| **TF Interaction Networks** | Cell-type-resolved motif regulatory networks | Choose a cell type, adjust the edge count and weight range, and select a motif to focus the network. |
+| **TF Interface Variants** | Predicted TF complex structures and associated ClinVar variant sites | Choose **Common**, or **Specific** with a cell type, select a supported TF pair, and click a residue link in the ClinVar table to highlight it in the structure viewer. |
+| **Download data** | Single-cell data, SEACells, model checkpoints, regulatory associations, structures, and variant tables | Select a resource or use **View & Download** to choose a file from a grouped resource. |
 
 ### Example explorations
 
-- **Gene expression and accessibility:** query `CD79A` in **Single cell omics**, inspect the UMAP, and use the box plot tool to compare cell groups. Open the IGV track tool to inspect genomic signal around the queried gene.
-- **Motif networks:** select a cell type in **Motif-centered Network** and query `AHR`. Inspect the edge weights and their signs in the selected cellular context.
-- **Structure and variants:** select `ATF2` and `CREB5` in **Variant mechanism** and inspect the available residue links and clinical annotations alongside the predicted structure.
-
-For illustrated instructions, open **Manual** in the website footer or visit the [website manual](https://hemeatlas.aigenomicsyulab.com/#user-guide-preview).
+- **Gene expression and accessibility:** query `CD79A` in **Single-cell Multiomics**, inspect the UMAP, and use the box plot tool to compare RNA expression across cell groups. Open the genome browser to inspect genomic signal around the queried gene.
+- **Motif networks:** select a cell type in **TF Interaction Networks** and query `RUNX/1`. Inspect the edge weights and their signs in the selected cellular context.
+- **Structure and variants:** select `ATF2` and `CREB5` in **TF Interface Variants** and inspect the available residue links and clinical annotations alongside the predicted structure.
 
 ## Data downloads
 
-Visit the **Data Download** module on the [HemeAtlas website](https://hemeatlas.aigenomicsyulab.com/) to access:
+Visit the **Download data** module on the [HemeAtlas website](https://hemeatlas.aigenomicsyulab.com/) to access:
 
-- **Single-cell data:** RNA expression, ATAC gene activity, peak matrices, and ATAC fragment archives.
+- **Single-cell data:** RNA expression, ATAC-derived gene activity, peak matrices, and ATAC fragment archives.
 - **SEACell data:** paired metacell RNA profiles, ATAC peak matrices, and gene accessibility scores.
 - **Fine-tuned HemeGET models:** checkpoints trained on the full SEACell collection and the HSPC subset.
 - **Regulatory associations:** cell-type-resolved motif–motif association tables.
