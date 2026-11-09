@@ -7,7 +7,7 @@
 
 This repository accompanies our forthcoming preprint:
 
-> **AI-driven single-cell multi-omic modeling reveals the regulation of human hematopoiesis and pathogenic rewiring.**
+> **AI-driven inference from single-cell multi-omics maps the regulation of human hematopoiesis and its rewiring in disease**
 
 HemeAtlas brings together paired gene expression and chromatin accessibility profiles from human peripheral blood, bone marrow, and fetal liver across developmental stages and healthy and disease contexts. The study combines harmonized data processing, consensus cell annotation, multi-omics integration benchmarking, and metacell aggregation to provide a reference for investigating hematopoietic cell states.
 
@@ -22,7 +22,7 @@ HemeAtlas brings together paired gene expression and chromatin accessibility pro
 | Fine-grained cell states | 42 |
 | Paired SEACell metacells | 21,795 |
 
-Building on this resource, **HemeGET** adapts the [General Expression Transformer (GET)](https://github.com/GET-Foundation/get_model) to paired hematopoietic metacell profiles. It models the relationship between chromatin accessibility and gene expression and supports the inference of cell-state-aware regulatory programs and candidate transcription factor (TF) interactions. The study combines these predictions with protein structure modeling, ClinVar annotations, biochemical validation, and patient-derived transcriptomic analyses to investigate how coding variants may perturb TF partnerships.
+Building on this resource, **HemeGET**, a context-aware regulatory model, adapts the [General Expression Transformer (GET)](https://github.com/GET-Foundation/get_model) to paired hematopoietic metacell profiles. It models the relationship between chromatin accessibility and gene expression and supports the inference of cell-state-aware regulatory programs and candidate transcription factor (TF) partnerships and their associated gene programs. The study combines these predictions with protein structure modeling, ClinVar annotations, biochemical validation, and patient-derived transcriptomic analyses to investigate how coding variants may perturb TF partnerships.
 
 The resulting networks represent model-inferred regulatory associations. Predicted TF interaction interfaces and variant overlaps support hypothesis generation and prioritization; they do not establish physical binding or pathogenic mechanisms for every predicted interaction.
 
@@ -104,14 +104,14 @@ Use a separate output directory for derived results and retain cell/feature iden
 | [14_Common_and_specific_TF_interaction.ipynb](notebooks/14_Common_and_specific_TF_interaction.ipynb) | Common and cell-type-specific candidate TF networks |
 | [15_Variants_affect_TF_interaction.ipynb](notebooks/15_Variants_affect_TF_interaction.ipynb) | Structure-based interface and variant analyses |
 | [16_Motif_network_external_validation.ipynb](notebooks/16_Motif_network_external_validation.ipynb) | STRING v11.5, Blood ChIP-Atlas CoLo, and BioID/AP-MS benchmarks of HSPC motif networks |
-| [17_Common_specific_TF_PLP_enrichment.ipynb](notebooks/17_Common_specific_TF_PLP_enrichment.ipynb) | Separate specific (123 P/LP TFs) and common (42 P/LP TFs) interface enrichment and TF-stratified pathogenicity analyses |
-| [18_RUNX1_FPDMM_and_AML_transcriptomics.ipynb](notebooks/18_RUNX1_FPDMM_and_AML_transcriptomics.ipynb) | Published RUNX1-FPDMM HSC vs healthy HSC enrichment; AML D171G/D198G vs RUNX1 truncation differential expression and target enrichment |
+| [17_Common_specific_TF_PLP_enrichment.ipynb](notebooks/17_Common_specific_TF_PLP_enrichment.ipynb) | Separate specific (123 TFs) and common (42 TFs) positional enrichment of P/LP missense variants at predicted interfaces and TF-stratified interface-localization analyses |
+| [18_RUNX1_FPDMM_and_AML_transcriptomics.ipynb](notebooks/18_RUNX1_FPDMM_and_AML_transcriptomics.ipynb) | Published RUNX1-FPDMM HSC vs healthy HSC enrichment; AML D198G (D171G-equivalent) vs RUNX1 truncation differential expression and target enrichment |
 
 ## Citation and support
 
 The accompanying paper will be released as a preprint:
 
-> *AI-driven single-cell multi-omic modeling reveals the regulation of human hematopoiesis and pathogenic rewiring.*
+> *AI-driven inference from single-cell multi-omics maps the regulation of human hematopoiesis and its rewiring in disease*
 
 The preprint link and complete citation will be added once it is posted. When using HemeAtlas, please cite the preprint when available and acknowledge the original datasets and analysis tools relevant to your work.
 
